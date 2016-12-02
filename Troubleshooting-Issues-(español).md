@@ -1,4 +1,4 @@
-# Error hablado "Error: EDEngineer no está abierto o la opción de servidor local no está activa o sin puerto asignado."
+# "Error: EDEngineer no está abierto o la opción de servidor local no está activa o sin puerto asignado."
 
 Si al ejecutar uno de los comandos obtienes esta respuesta la causa del error pueden ser las siguientes:
 
