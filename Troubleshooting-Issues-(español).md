@@ -4,12 +4,12 @@ Si al ejecutar uno de los comandos obtienes esta respuesta la causa del error pu
 
  1) EDEngineer no está ejecutándose. Comprobar que está abierto.
 
-![](https://s15.postimg.org/sf4fshrfv/EDEngineer_run.png)
+![Comprobar que está abierto](https://s15.postimg.org/sf4fshrfv/EDEngineer_run.png)
 
  2) La opción de servidor local en EDEngineer no está activa. Como activar.
 
-![](https://s11.postimg.org/ju068gysj/EDEngineer_activate_local_server.png)
+![Como activar](https://s11.postimg.org/gwjk0b6nn/EDEngineer_activate_local_server.png)
 
  3) VoiceAttack no está cargando el plugin VAExtensions. Hay que activarlo en la opciones de VoiceAttack.
 
-![](https://s12.postimg.org/f6bex9y71/Activate_enable_plugin.png)
+![Hay que activarlo en la opciones de VoiceAttack](https://s12.postimg.org/f6bex9y71/Activate_enable_plugin.png)
